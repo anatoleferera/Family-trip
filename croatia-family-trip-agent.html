@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Quiet Adriatic — A Curated Family Escape</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --parchment:#F2EDE3;
+    --ink:#2B2A28;
+    --sage:#6B7A5E;
+    --terracotta:#A6492D;
+    --slate:#3D5A6C;
+    --coast:#8C5A2B;
+    --line:#C9C2AC;
+    --sage-tint:#E4E6DA;
+    --slate-tint:#DEE6E9;
+    --coast-tint:#EFE0CB;
+    --paper-card:#FBF9F4;
+    --gold:#B8893F;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--parchment);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+
+  a{color:inherit;}
+
+  .mono{
+    font-family:'JetBrains Mono',monospace;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+
+  .wrap{
+    max-width:960px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ---------- TOP AGENT BAR ---------- */
+
+
+
+
+
+  /* ---------- HERO ---------- */
+
+  .hero{
+    position:relative;
+    padding:64px 0 56px;
+    overflow:hidden;
+  }
+
+  .hero-eyebrow{
+    font-size:12px;
+    color:var(--terracotta);
+    font-weight:700;
+    margin-bottom:18px;
+  }
+
+  .hero h1{
+    font-size:clamp(38px,6.5vw,62px);
+    max-width:780px;
+    color:var(--ink);
+  }
+
+  .hero h1 em{
+    font-style:italic;
+    color:var(--terracotta);
+  }
+
+  .hero p.lede{
+    margin-top:20px;
+    max-width:560px;
+    font-size:17.5px;
+    color:#52504a;
+  }
+
+
+  .hero-meta{
+    margin-top:32px;
+    display:flex;
+    gap:28px;
+    flex-wrap:wrap;
+  }
+
+  .hero-meta div{
+    border-left:2px solid var(--line);
+    padding-left:14px;
+  }
+
+  .hero-meta .num{
+    font-family:'Fraunces',serif;
+    font-size:24px;
+    font-weight:600;
+  }
+
+  .hero-meta .lbl{
+    font-size:11px;
+    color:#7a776e;
+    margin-top:2px;
+  }
+
+  /* ---------- DESTINATION NAV ---------- */
+
+  .dest-nav{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    padding:24px 0 8px;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    margin-top:8px;
+  }
+
+  .dest-nav a{
+    text-decoration:none;
+    font-size:12px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+    padding:8px 14px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    color:#52504a;
+    transition:background 0.2s ease, color 0.2s ease;
+    margin-bottom:12px;
+  }
+
+  .dest-nav a:hover{
+    background:var(--ink);
+    color:var(--parchment);
+    border-color:var(--ink);
+  }
+
+  /* ---------- SECTION CHAPTER HEADERS ---------- */
+
+  .chapter{
+    padding:60px 0 12px;
+    border-top:1px solid var(--line);
+    scroll-margin-top:16px;
+  }
+
+  .chapter-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:12px;
+    font-weight:700;
+    padding:6px 12px;
+    border-radius:100px;
+    margin-bottom:18px;
+  }
+
+  .tag-sage{ background:var(--sage-tint); color:var(--sage); }
+  .tag-slate{ background:var(--slate-tint); color:var(--slate); }
+  .tag-coast{ background:var(--coast-tint); color:var(--coast); }
+
+  .chapter h2{
+    font-size:clamp(28px,4.6vw,42px);
+  }
+
+
+
+  .chapter .sub{
+    margin-top:16px;
+    max-width:620px;
+    color:#52504a;
+    font-size:15.5px;
+  }
+
+  /* ---------- SUBSECTION LABELS ---------- */
+
+  .subsection-label{
+    margin-top:42px;
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+
+  .subsection-label h4{
+    font-size:13px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:#7a776e;
+    white-space:nowrap;
+  }
+
+  .subsection-label .rule{
+    height:1px;
+    background:var(--line);
+    flex:1;
+  }
+
+  .map-link{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    margin-top:18px;
+    font-size:12.5px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--terracotta);
+    text-decoration:none;
+    border-bottom:1px solid currentColor;
+    padding-bottom:2px;
+  }
+
+  .map-link:hover{ opacity:0.7; }
+
+  /* ---------- HOTEL CARDS ---------- */
+
+  .hotel-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+
+  .hotel-card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:22px;
+    position:relative;
+  }
+
+  .hotel-card .top-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+
+  .hotel-card h3{
+    font-size:20px;
+    font-weight:600;
+  }
+
+  .hotel-card .place{
+    font-size:12.5px;
+    color:#7a776e;
+    margin-top:3px;
+  }
+
+  .score-pill{
+    flex-shrink:0;
+    text-align:right;
+  }
+
+  .score-pill .score{
+    font-family:'Fraunces',serif;
+    font-size:21px;
+    font-weight:700;
+  }
+
+  .sage-zone .score{color:var(--sage);}
+  .slate-zone .score{color:var(--slate);}
+  .coast-zone .score{color:var(--coast);}
+
+  .score-pill .src{
+    font-size:10px;
+    color:#9b9789;
+    margin-top:1px;
+  }
+
+  .hotel-card .desc{
+    margin-top:13px;
+    font-size:14.5px;
+    color:#3f3d39;
+  }
+
+  .review-strip{
+    margin-top:15px;
+    padding:13px 15px;
+    background:rgba(0,0,0,0.025);
+    border-left:3px solid var(--line);
+    font-size:13.5px;
+    font-style:italic;
+    color:#52504a;
+  }
+
+  .sage-zone .review-strip{border-left-color:var(--sage);}
+  .slate-zone .review-strip{border-left-color:var(--slate);}
+  .coast-zone .review-strip{border-left-color:var(--coast);}
+
+  .review-strip .att{
+    display:block;
+    margin-top:8px;
+    font-style:normal;
+    font-size:10.5px;
+    color:#9b9789;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  .tag-row{
+    margin-top:15px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+
+  .tag-row span{
+    font-size:10.5px;
+    padding:4px 10px;
+    border:1px solid var(--line);
+    border-radius:100px;
+    color:#52504a;
+  }
+
+
+  /* ---------- ACTIVITY LIST ---------- */
+
+  .activity-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:14px;
+  }
+
+  .activity-card{
+    padding:18px 20px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:rgba(255,255,255,0.4);
+  }
+
+  .activity-card .a-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:10px;
+  }
+
+  .activity-card h5{
+    font-family:'Fraunces',serif;
+    font-size:16.5px;
+    font-weight:600;
+  }
+
+  .activity-card .a-meta{
+    font-size:10.5px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:#9b9789;
+    white-space:nowrap;
+  }
+
+  .activity-card p{
+    margin-top:8px;
+    font-size:14px;
+    color:#52504a;
+  }
+
+  /* ---------- RESTAURANT CARDS ---------- */
+
+  .resto-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:14px;
+  }
+
+  .resto-card{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:4px;
+    padding:18px 20px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:var(--paper-card);
+  }
+
+  .resto-card .r-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .resto-card h5{
+    font-family:'Fraunces',serif;
+    font-size:17px;
+    font-weight:600;
+  }
+
+  .resto-card .r-star{
+    font-size:11px;
+    font-family:'JetBrains Mono',monospace;
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  .resto-card .r-loc{
+    font-size:12px;
+    color:#9b9789;
+    margin-top:1px;
+  }
+
+  .resto-card p{
+    margin-top:9px;
+    font-size:14px;
+    color:#3f3d39;
+  }
+
+  .resto-card .r-quote{
+    margin-top:8px;
+    font-size:13px;
+    font-style:italic;
+    color:#6b6859;
+  }
+
+  /* ---------- ITINERARY TABS ---------- */
+
+  .itin-section{
+    padding:60px 0 80px;
+    border-top:1px solid var(--line);
+  }
+
+  .itin-tabs{
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+    flex-wrap:wrap;
+    border-bottom:1px solid var(--line);
+  }
+
+  .itin-tab{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    padding:12px 16px;
+    cursor:pointer;
+    border:none;
+    background:transparent;
+    color:#9b9789;
+    border-bottom:2px solid transparent;
+    transition:color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .itin-tab.active{
+    color:var(--ink);
+    border-bottom:2px solid var(--terracotta);
+  }
+
+  .itin-tab:hover{ color:var(--ink); }
+
+  .itin-panel{
+    display:none;
+    margin-top:34px;
+    animation:fadeIn 0.35s ease;
+  }
+
+  .itin-panel.active{ display:block; }
+
+  @keyframes fadeIn{
+    from{opacity:0; transform:translateY(6px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+
+  .itin-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-bottom:10px;
+  }
+
+  .itin-head h3{
+    font-size:24px;
+  }
+
+  .itin-head .pace{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    color:#7a776e;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    border:1px solid var(--line);
+    padding:5px 10px;
+    border-radius:100px;
+  }
+
+  .exclusive-box{
+    margin:16px 0 26px;
+    padding:15px 17px;
+    background:#FBF3E9;
+    border:1px solid #E8D5BC;
+    border-radius:4px;
+    font-size:13.5px;
+  }
+
+  .exclusive-box strong{
+    display:block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--terracotta);
+    margin-bottom:6px;
+  }
+
+  .day-list{
+    list-style:none;
+  }
+
+  .day-list li{
+    display:grid;
+    grid-template-columns:58px 1fr;
+    gap:16px;
+    padding:15px 0;
+    border-top:1px solid var(--line);
+  }
+
+  .day-list li:last-child{border-bottom:1px solid var(--line);}
+
+  .day-list .d{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    color:#9b9789;
+    padding-top:2px;
+  }
+
+  .day-list .body strong{
+    display:block;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:3px;
+  }
+
+  .day-list .body span{
+    font-size:13.5px;
+    color:#52504a;
+  }
+
+  /* ---------- CLOSING CTA ---------- */
+
+  /* ---------- MAPS & LOCATIONS REFERENCE ---------- */
+
+  .maps-section{
+    padding:60px 0 70px;
+    border-top:1px solid var(--line);
+  }
+
+  .map-region{
+    margin-top:40px;
+  }
+
+  .map-region-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:16px;
+  }
+
+  .map-region-head h3{
+    font-size:21px;
+  }
+
+  .map-region-head .open-all{
+    font-size:11px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--terracotta);
+    text-decoration:none;
+    border-bottom:1px solid currentColor;
+    padding-bottom:2px;
+    white-space:nowrap;
+  }
+
+  .map-region-head .open-all:hover{ opacity:0.7; }
+
+  .location-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .location-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    padding:13px 16px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:var(--paper-card);
+    text-decoration:none;
+    color:var(--ink);
+    transition:border-color 0.2s ease;
+  }
+
+  .location-card:hover{ border-color:var(--terracotta); }
+
+  .location-card .l-info{ min-width:0; }
+
+  .location-card .l-name{
+    font-size:14.5px;
+    font-weight:600;
+  }
+
+  .location-card .l-addr{
+    font-size:12px;
+    color:#9b9789;
+    margin-top:1px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+
+  .location-card .l-meta{
+    flex-shrink:0;
+    text-align:right;
+  }
+
+  .location-card .l-rating{
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    color:var(--gold);
+  }
+
+  .location-card .l-arrow{
+    font-size:11px;
+    color:#9b9789;
+    margin-top:1px;
+  }
+
+  @media (min-width:680px){
+    .location-grid{ grid-template-columns:1fr 1fr; }
+  }
+
+  .mini-map-wrap{
+    margin-bottom:16px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    overflow:hidden;
+    background:var(--parchment);
+  }
+
+  .mini-map{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+
+  .map-legend{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+    padding:8px 14px;
+    border-top:1px solid var(--line);
+    background:var(--paper-card);
+  }
+
+  .map-legend span{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:10.5px;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+    color:#7a776e;
+  }
+
+  .map-legend i{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    display:inline-block;
+  }
+
+  .legend-divider{
+    color:var(--line);
+  }
+
+  .cta-band{
+    padding:56px 0;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+
+  .cta-band h2{
+    font-size:clamp(26px,4vw,36px);
+    max-width:600px;
+    margin:0 auto;
+  }
+
+  .cta-band p{
+    margin-top:14px;
+    color:#52504a;
+    font-size:15px;
+    max-width:480px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+
+  /* ---------- FOOTER ---------- */
+
+  footer{
+    padding:36px 0 56px;
+    border-top:1px solid var(--line);
+    font-size:12.5px;
+    color:#9b9789;
+  }
+
+  /* ---------- FOCUS ---------- */
+
+  button:focus-visible, .itin-tab:focus-visible, a:focus-visible{
+    outline:2px solid var(--terracotta);
+    outline-offset:2px;
+  }
+
+  @media (min-width:680px){
+    .hotel-grid{ grid-template-columns:1fr 1fr; }
+    .activity-grid{ grid-template-columns:1fr 1fr; }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-eyebrow mono">Six Destinations · Family of Six · One Week</div>
+    <h1>Northern Croatia &amp; <em>Northeastern Italy</em></h1>
+    <p class="lede">A planning guide for a family holiday across six destinations — hilltop Istria, the Julian Alps border country, the Kvarner coast at Opatija, and the islands of Cres and Pag. Each section covers where to stay, what to do, and where to eat, so you can compare and decide.</p>
+    <div class="hero-meta">
+      <div><div class="num">6</div><div class="lbl mono">Destinations</div></div>
+      <div><div class="num">6</div><div class="lbl mono">Travelers</div></div>
+      <div><div class="num">6</div><div class="lbl mono">Areas</div></div>
+      <div><div class="num">2</div><div class="lbl mono">Countries</div></div>
+    </div>
+  </section>
+
+  <nav class="dest-nav">
+    <a href="#istria">Istria</a>
+    <a href="#friuli">Friuli</a>
+    <a href="#opatija">Opatija</a>
+    <a href="#cres">Cres</a>
+    <a href="#pag">Novalja &amp; Pag</a>
+    <a href="#itineraries">Plan The Week</a>
+    <a href="#maps">Maps</a>
+  </nav>
+
+  <!-- CHAPTER 1: ISTRIA -->
+  <section class="chapter sage-zone" id="istria">
+    <span class="chapter-tag tag-sage">Hill Country</span>
+    <h2>Istria's quiet interior</h2>
+    <p class="sub">Medieval hilltop towns in the Istrian interior — Motovun and Labin — away from the coastal resort strip. Expect stone lanes, truffle forests, and ridge hiking. Quieter than the coast, cheaper in summer, and easier to get a table for dinner.</p>
+    <a class="map-link" href="https://maps.google.com/?cid=7455028685578949984" target="_blank" rel="noopener">View Motovun &amp; Labin area on map →</a>
+
+    <div class="subsection-label"><h4>Where We'd Book You</h4><div class="rule"></div></div>
+    <div class="hotel-grid">
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>Hotel Kastel</h3><div class="place">Motovun, inside the old walls</div></div>
+          <div class="score-pill"><div class="score">4.0</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">Step out the door onto Motovun's stone lanes. Family rooms, simple and comfortable, no pretence.</p>
+        <div class="review-strip">Right in the heart of the medieval town, an easy walk to the walls and bell tower with the kids.<span class="att">— traveler review, Tripadvisor</span></div>
+        <div class="tag-row"><span>Family rooms</span><span>Walkable old town</span></div>
+      </div>
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>San Canzian Hotel &amp; Residences</h3><div class="place">Near Motovun</div></div>
+          <div class="score-pill"><div class="score">4.5</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">Residence-style rooms with real space — practical for splitting six people across two connecting units, set among vineyards.</p>
+        <div class="review-strip">Spacious, quiet, surrounded by vineyards — a good base for exploring without being stuck in town traffic.<span class="att">— traveler review, Tripadvisor</span></div>
+        <div class="tag-row"><span>Multi-room units</span><span>Pool</span></div>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Things To Do</h4><div class="rule"></div></div>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <div class="a-top"><h5>Učka ridge trail</h5><span class="a-meta">Half day · Moderate</span></div>
+        <p>Sea views over the whole Kvarner Gulf from the ridge, with family-friendly sections that don't require technical scrambling. Start from the Poklon pass car park to cut the climb in half — from there it's a well-marked path to the Vojak lookout tower, and on a clear day you can see as far as the Italian and Slovenian Alps. Bring water; there's no shade once you're above the treeline.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Truffle hunting, Mirna Valley</h5><span class="a-meta">2–3 hrs · Easy</span></div>
+        <p>A working forest walk with trained dogs and a local hunter — genuinely hands-on, not a tourist photo-op. Most outfits finish with a tasting of whatever's found that day, paired with local wine. Autumn (white truffle season) is when this is at its best, but black truffles run through summer too, so it's worth doing whenever you visit.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Pazin canyon &amp; castle</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>The dramatic gorge that reportedly inspired Jules Verne, plus an easy rim walk and a genuinely good castle museum. The castle itself houses both a town history exhibit and an ethnographic museum — worth the entry fee even if you're not usually museum people. The canyon floor is closed to casual walkers, but the rim path gives plenty of vertigo-inducing viewpoints.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Labin old town</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>Galleries and artisan studios inside a real hill-town core, with Rabac's beach ten minutes below if anyone wants a swim. Labin splits cleanly into the old hilltop town (cobbled, car-free, full of independent galleries) and the modern lower town — spend your time up top, then drive down to Rabac for an afternoon swim before dinner.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Kaštel Cultural Centre, Motovun</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>An interactive museum on the main square covering local history and food — runs cooking classes and exhibitions that work well for kids on a slower-paced day. Open until 6pm daily, so it's an easy add-on after a morning walk on the walls rather than something you need to plan a whole afternoon around.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Grožnjan &amp; the Parenzana trail</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>A "mini Motovun" hill town with even fewer visitors, full of artist studios — reached via a converted Habsburg-era railway path that's now a scenic walking and cycling route. The Parenzana once ran all the way from Trieste to Poreč; this section between Motovun, Buje, and Grožnjan is flat, well-shaded, and works well for kids on bikes since there's no steep climbing involved.</p>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Where We'd Eat</h4><div class="rule"></div></div>
+    <div class="resto-grid">
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Fakin</h5><span class="r-star">Local Institution</span></div>
+        <div class="r-loc">Bottom of Motovun, attached to the family's own vineyard</div>
+        <p>Istrian classics paired with the winery's own labels — fuži with truffles, slow-cooked beef, simple done extremely well.</p>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Roxanich Winery Restaurant</h5><span class="r-star">Special Occasion</span></div>
+        <div class="r-loc">Just outside Motovun</div>
+        <p>A working winery restaurant with a tasting menu built around the harvest — book the table on the terrace if the weather holds.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 2: FRIULI -->
+  <section class="chapter slate-zone" id="friuli">
+    <span class="chapter-tag tag-slate">The Julian Border</span>
+    <h2>Cividale &amp; the Julian Alps</h2>
+    <p class="sub">A UNESCO old town (Cividale del Friuli) and alpine hiking (Sella Nevea / Tarvisio) within about an hour of each other, right on the Slovenian border. Very few foreign tourists visit either. Suits families who want proper mountains alongside history.</p>
+    <a class="map-link" href="https://maps.google.com/?cid=976194009771797995" target="_blank" rel="noopener">View Cividale &amp; the Julian Alps on map →</a>
+
+    <div class="subsection-label"><h4>Where We'd Book You</h4><div class="rule"></div></div>
+    <div class="hotel-grid">
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>Domus Iulii</h3><div class="place">Cividale del Friuli, old town</div></div>
+          <div class="score-pill"><div class="score">4.5</div><div class="src">Booking.com</div></div>
+        </div>
+        <p class="desc">Air-conditioned rooms in the historic core, a short walk from the Devil's Bridge. Rooms for four are repeatedly praised for being spotless and generous.</p>
+        <div class="review-strip">The room for four was spacious, super clean, amazing bedsheets — the host Francesca was friendly and gave us good local tips.<span class="att">— traveler review, Booking.com</span></div>
+        <div class="tag-row"><span>Rooms for 4+</span><span>Old town walk</span></div>
+      </div>
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>Hotel Edelhof</h3><div class="place">Tarvisio, Julian Alps</div></div>
+          <div class="score-pill"><div class="score">4.0</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">Straightforward, well-located alpine hotel — useful if you'd rather sleep in the mountains and day-trip into Cividale instead of the reverse.</p>
+        <div class="review-strip">One of the better-located family hotels in Tarvisio for trail access, consistently among the top-rated in the area.<span class="att">— aggregated Tripadvisor rating</span></div>
+        <div class="tag-row"><span>Trailhead access</span><span>Mountain base</span></div>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Things To Do</h4><div class="rule"></div></div>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <div class="a-top"><h5>Sella Nevea high trail</h5><span class="a-meta">Full day · Moderate</span></div>
+        <p>Real mountain terrain with marked family routes and dramatic limestone peaks — this is the trip's main alpine day. The cable car up from the village base saves a couple of hours of climbing, leaving you fresh for the high trails, which weave between exposed scree slopes and pockets of larch forest. Pack layers; it's noticeably colder up top even in summer.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Cividale UNESCO core</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>The Lombard Temple, the Christian Museum, and the old Jewish quarter, plus the Devil's Bridge over the river gorge. A combined ticket covers the Duomo museum, the Lombard Temple, and the Archaeological Museum, which is worth buying upfront rather than paying separately at each site. The Natisone River below the bridge runs a striking emerald green — a good spot to pause for photos.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Gorizia / Nova Gorica</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>A town genuinely split by the Italy–Slovenia border, with Cold War-era history that's rarely on a tourist itinerary. You can walk from the Italian side to the Slovenian side across what was once a heavily guarded frontier without showing a passport — a striking, low-key way to illustrate European history for older kids.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Vipava Valley walk</h5><span class="a-meta">2–3 hrs · Easy</span></div>
+        <p>Gentle wine-country paths across the Slovenian border, almost no visitors, a good way to break up a transfer day. The valley is known for its strong, dry "burja" wind and for indigenous grape varieties you won't see elsewhere — most family-run wineries along the route are happy to do a quick, casual tasting even without a booking.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>National Archaeological Museum</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>Housed in the Palazzo dei Provveditori Veneti on the main square — Roman, early Christian, and Lombard artefacts that put the town's UNESCO status in context. The collection is compact enough to do properly in an hour, making it an easy slot before or after lunch rather than a half-day commitment.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Celtic Hypogeum &amp; Saturday market</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>A mysterious underground rock-cut chamber of disputed origin, a five-minute walk from Cividale's weekly farmers' market for local cheese, cured meats, and produce. The Hypogeum's exact purpose — burial site, prison, or water cistern — is still debated by historians, which makes it a genuinely interesting stop rather than just another old stone room. Time your visit for Saturday morning to catch the market too.</p>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Where We'd Eat</h4><div class="rule"></div></div>
+    <div class="resto-grid">
+      <div class="resto-card">
+        <div class="r-top"><h5>Bosco Romagno</h5><span class="r-star">Repeat Visit</span></div>
+        <div class="r-loc">Farm-stay restaurant, countryside near Cividale</div>
+        <p>Honest, ingredient-led Friulian cooking — guests come back specifically to bring their families.</p>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Locanda Al Castello</h5><span class="r-star">Local Favourite</span></div>
+        <div class="r-loc">Near Cividale's old town</div>
+        <p>Reliable regional cooking close to the UNESCO core — a good landing spot after a museum-heavy day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 3: OPATIJA -->
+  <section class="chapter coast-zone" id="opatija">
+    <span class="chapter-tag tag-coast">The Habsburg Riviera</span>
+    <h2>Opatija</h2>
+    <p class="sub">A Habsburg-era seaside town with a 12km coastal promenade, good restaurants, and Učka Nature Park right behind it. More elegant and less crowded than the southern Dalmatian coast, with fewer all-inclusive resorts and more independent hotels.</p>
+    <a class="map-link" href="https://maps.google.com/?cid=288420937511715472" target="_blank" rel="noopener">View Opatija &amp; the Lungomare on map →</a>
+
+    <div class="subsection-label"><h4>Where We'd Book You</h4><div class="rule"></div></div>
+    <div class="hotel-grid">
+      <div class="hotel-card">
+                <div class="top-row">
+          <div><h3>Hotel Kvarner — Liburnia</h3><div class="place">Opatija seafront</div></div>
+          <div class="score-pill"><div class="score">9.6</div><div class="src">Guest rating</div></div>
+        </div>
+        <p class="desc">A grand Belle Époque hotel that takes families seriously — cribs, rollaway beds, and an accessible pool, all in a building with real period character.</p>
+        <div class="review-strip">Outstanding choice for families seeking a memorable getaway, with thoughtful touches for younger travelers throughout.<span class="att">— aggregated guest rating</span></div>
+        <div class="tag-row"><span>Family amenities</span><span>Seafront</span><span>Period building</span></div>
+      </div>
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>Hotel Admiral</h3><div class="place">Opatija, 10 min walk to centre</div></div>
+          <div class="score-pill"><div class="score">4.3</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">Half-board done properly — fresh vegetables, food cooked in front of you, and a genuinely good breakfast spread. Easy walking distance to the old town.</p>
+        <div class="review-strip">The food, we were half board, was amazing. Everything cooked well and sometimes on the spot in front of you.<span class="att">— traveler review, Tripadvisor</span></div>
+        <div class="tag-row"><span>Half board</span><span>Walkable</span></div>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Things To Do</h4><div class="rule"></div></div>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <div class="a-top"><h5>The Lungomare, full length</h5><span class="a-meta">3–4 hrs · Easy</span></div>
+        <p>A 12km Habsburg-era promenade from Volosko to Lovran — walk it in sections, with a swim and an ice cream built in. Built in 1889 for Emperor Franz Joseph, it's flat, fully paved, and shaded most of the way, so it's manageable for a family of six at very different fitness levels. You don't need to do the whole thing in one go — pick a stretch, swim, and taxi or bus back if anyone's tired.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Volosko harbour</h5><span class="a-meta">2 hrs · Easy</span></div>
+        <p>A tiny fishing harbour at the promenade's northern end, ringed with galleries and seafood spots — far quieter than central Opatija. It's the kind of place that rewards just sitting at a harbourside café for an hour rather than ticking off sights — most visitors only pass through, so it stays calm even in peak season.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Vojak summit, Učka Nature Park</h5><span class="a-meta">Half day · Moderate</span></div>
+        <p>A historic lookout tower with 360° views across the whole Kvarner Gulf — a proper hike, not just a roadside viewpoint. On a clear day the view stretches to the Italian and Slovenian Alps and you can pick out Venice on the horizon. The tower itself dates to the 19th century and has a small café at the base for a post-hike coffee.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Boat trip to Cres</h5><span class="a-meta">Full day · Easy</span></div>
+        <p>A relaxed alternative way to reach Cres for a day, rather than the car-ferry route — good for breaking up a hiking-heavy week. Several operators run small-boat trips from Opatija that combine the crossing with a swim stop at a quiet cove en route, which makes it feel like an outing in its own right rather than just transport.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Villa Angiolina &amp; Museum of Croatian Tourism</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>A 19th-century noble villa set in gardens with 150 plant species — the museum traces how Opatija became Croatia's first resort town, an easy indoor option on a hot afternoon. The gardens alone are worth the visit even without going inside; look out for the camellias, Opatija's symbolic flower, and the original "Maiden with the Seagull" statue housed inside.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Volosko fishing harbour &amp; market</h5><span class="a-meta">2 hrs · Easy</span></div>
+        <p>A working mandrać harbour at the Lungomare's northern end, with a small morning market and galleries — quieter and more local than central Opatija. Go before midday to catch the freshest produce and the boats still unloading the morning's catch; by afternoon it shifts to more of a café-and-stroll atmosphere.</p>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Where We'd Eat</h4><div class="rule"></div></div>
+    <div class="resto-grid">
+      <div class="resto-card">
+        <div class="r-top"><h5>Nebo, Hilton Costabella</h5><span class="r-star">★ Michelin Star</span></div>
+        <div class="r-loc">Opatija</div>
+        <p>Inventive Croatian fine dining with panoramic Kvarner views. Book well ahead — this is the splurge night of the trip.</p>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Restaurant Draga di Lovrana</h5><span class="r-star">★ Michelin Star</span></div>
+        <div class="r-loc">Forested valley above Lovran, short drive from Opatija</div>
+        <p>Kvarner's first Michelin-starred kitchen, tucked into a green valley with views to Cres — worth the winding drive up.</p>
+        <div class="r-quote">"A peaceful setting that's reason enough for the trip up from Lovran."</div>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Tramerka</h5><span class="r-star">Local Favourite</span></div>
+        <div class="r-loc">Opatija old town</div>
+        <p>An authentic rustic tavern away from the seafront prices — grilled fish and traditional Kvarner dishes done simply.</p>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Istranka</h5><span class="r-star">Family Friendly</span></div>
+        <div class="r-loc">Opatija, covered terrace</div>
+        <p>Fresh seafood plus an Istrian-leaning menu of gnocchi and truffle dishes — a reliable choice if the table includes a non-seafood eater.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 4: CRES -->
+  <section class="chapter sage-zone" id="cres">
+    <span class="chapter-tag tag-sage">The Wild Island</span>
+    <h2>Cres</h2>
+    <p class="sub">A large, sparsely populated island with griffon vultures, a near-abandoned clifftop village (Lubenice), ancient oak forest, and very few tourists even in August. It's the least developed destination on this list — good if the family wants somewhere genuinely quiet and wild, though facilities are basic outside Cres Town.</p>
+    <a class="map-link" href="https://maps.google.com/?cid=2531267121846748311" target="_blank" rel="noopener">View Cres island on map →</a>
+
+    <div class="subsection-label"><h4>Where We'd Book You</h4><div class="rule"></div></div>
+    <div class="hotel-grid">
+      <div class="hotel-card">
+                <div class="top-row">
+          <div><h3>Hotel Kimen</h3><div class="place">Cres Town, beachfront pinewood</div></div>
+          <div class="score-pill"><div class="score">4.3</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">A genuine family hotel — 223 rooms across three buildings, a beach right outside, and the old town a flat 10-minute walk along the shore path.</p>
+        <div class="review-strip">Great food, very family-hotel vibe, super friendly staff. Beach full of shade, clean sea, great for swimming.<span class="att">— traveler review, Tripadvisor</span></div>
+        <div class="tag-row"><span>Beachfront</span><span>Family-built</span><span>Walk to old town</span></div>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Things To Do</h4><div class="rule"></div></div>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <div class="a-top"><h5>Beli vulture sanctuary</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>The Caput Insulae centre cares for the island's griffon vultures — one of Europe's last colonies — with hands-on exhibits good for kids. Call ahead and ask the hotel to phone the centre, since seeing an actual vulture up close depends on whether one is currently in rehabilitation; the museum itself is worthwhile either way, with real historical photos of village life in Beli alongside the bird exhibits.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Lubenice clifftop village</h5><span class="a-meta">Half day · Moderate</span></div>
+        <p>A near-abandoned hilltop village with sweeping sea views and a trail down to the secluded Blue Grotto cove — 30–45 minutes each way. Lubenice has only a handful of permanent residents and one restaurant, so this isn't a place that gets crowded. The walk down to the beach is steep and needs proper shoes; budget closer to an hour back up in summer heat, and bring more water than you think you'll need.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Tramuntana forest walks</h5><span class="a-meta">2–4 hrs · Easy–Moderate</span></div>
+        <p>Ancient oak forest trails past a Roman-era stone labyrinth and lone chapels — genuinely quiet, even in August. The Tramuntana region is the island's wildest and greenest stretch, with marked trails that pass dry-stone walls and the occasional ruined hamlet — a good option if anyone in the group wants forest shade over coastal sun for a day.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Osor, Roman old town</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>A tiny former Roman settlement at the Cres–Lošinj land bridge, with a 15th-century cathedral and an open-air sculpture symposium. In Roman times Cres and Lošinj were a single island called Osor — the town's swing bridge marks the channel that now separates them, and stone fragments from antiquity are visible throughout the old centre.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Cres Town Museum, Arsan Palace</h5><span class="a-meta">1 hr · Easy</span></div>
+        <p>A small 16th-century palace museum tracing the island from Illyrian origins through Venetian rule — a good rainy-morning or midday-heat option. Compact enough to do in under an hour, with archaeological finds, traditional costumes, and maritime artefacts that give useful context before heading out to the rest of the island.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Osor market square &amp; summer concerts</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>A Renaissance market square with tenement houses and a roofed loggia, doubling as the stage for the open-air Osorske glazbene večeri music festival in summer. The square itself, ringed by 15th- and 16th-century buildings, is worth a slow wander even outside festival dates — check ahead, as a summer evening concert here is a genuinely memorable way to end a day on the island.</p>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Where We'd Eat</h4><div class="rule"></div></div>
+    <div class="resto-grid">
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Bukaleta</h5><span class="r-star">Worth The Drive</span></div>
+        <div class="r-loc">Loznati, 8km from Cres Town</div>
+        <p>The island's best-known lamb restaurant — a family raises and roasts its own, served three ways, with homemade bread and cheese.</p>
+        <div class="r-quote">"Excellent local food, the best lamb I ever ate, top of the top."</div>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Hibernicia</h5><span class="r-star">Rare Find</span></div>
+        <div class="r-loc">Lubenice — the village's only restaurant</div>
+        <p>One konoba serving one cliffside village. Lamb gulaš with handmade gnocchi, earned after the walk up from the beach.</p>
+        <div class="r-quote">"Authentic Cres food — the gnocchi melts in your mouth."</div>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Beli</h5><span class="r-star">Local Favourite</span></div>
+        <div class="r-loc">Beli, by the vulture centre</div>
+        <p>Traditional lamb under the bell and homemade nettle gnocchi — a natural lunch stop after the sanctuary visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 5: NOVALJA / PAG -->
+  <section class="chapter coast-zone" id="pag">
+    <span class="chapter-tag tag-coast">The Salt Island</span>
+    <h2>Novalja &amp; Pag</h2>
+    <p class="sub">Worth knowing upfront: Novalja is known for Zrće Beach and its club scene, which is aimed at young adults — it's real, and it's a 10-minute drive from the town centre. The rest of the island is completely different: a stark, dry landscape, centuries-old salt production, the island's distinctive sheep's cheese, and some genuinely good food. Fine for a family if you base slightly out of town (Hotel Boškinac is in vineyard countryside, clear of the club area).</p>
+    <a class="map-link" href="https://maps.google.com/?cid=12510276843590471022" target="_blank" rel="noopener">View Novalja &amp; Pag on map →</a>
+
+    <div class="subsection-label"><h4>Where We'd Book You</h4><div class="rule"></div></div>
+    <div class="hotel-grid">
+      <div class="hotel-card">
+                <div class="top-row">
+          <div><h3>Hotel Boškinac</h3><div class="place">Countryside outside Novalja</div></div>
+          <div class="score-pill"><div class="score">4.4</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">A boutique vineyard hotel with its own Michelin-starred restaurant on site — olive groves, vineyards, and a pool, well away from the beach-club scene.</p>
+        <div class="review-strip">Surrounded by lush greenery, olive groves and vineyards — the fine dining restaurant was a real highlight of the stay.<span class="att">— aggregated traveler review</span></div>
+        <div class="tag-row"><span>On-site Michelin star</span><span>Quiet setting</span><span>Pool</span></div>
+      </div>
+      <div class="hotel-card">
+        <div class="top-row">
+          <div><h3>Liberty Plaza</h3><div class="place">Novalja</div></div>
+          <div class="score-pill"><div class="score">4.2</div><div class="src">Tripadvisor</div></div>
+        </div>
+        <p class="desc">A solid central option with gardens and pool space, useful as a base for exploring the island without needing to be near Zrće at all.</p>
+        <div class="tag-row"><span>Pool</span><span>Central Novalja</span></div>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Things To Do (Beyond The Beach Clubs)</h4><div class="rule"></div></div>
+    <div class="activity-grid">
+      <div class="activity-card">
+        <div class="a-top"><h5>Roman aqueduct walk</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>Talijanova buža, a first-century-BC aqueduct passage beneath the town — arranged through the tourist office, genuinely unusual. It once carried fresh water more than a kilometre from surrounding fields into the old settlement, and walking part of the cool stone passage is a welcome break from the summer heat above ground. The entrance sits inside the Town Museum, so combine the two.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Olive groves of Lun</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>Ancient, gnarled olive trees at the island's northern tip, some reputedly over 1,000 years old, with quiet coastal paths around them. This is the furthest, quietest corner of the island — worth the drive specifically because almost nobody else makes the trip. Local producers sell oil directly on site, and the gnarled, wind-twisted shapes of the oldest trees make for striking photos.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Paška sir cheese tasting</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>Pag's award-winning sheep's cheese, aged on salt-sprayed pastures — a proper tasting flight beats the souvenir-shop wedge. The sheep graze on sage and other wild herbs along the salty coastline, which gives the cheese its distinctive sharp, slightly briny flavour — ask for it aged at different lengths to taste the difference, and pair it with the island's Žutica honey if it's on offer.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Pag Town &amp; the salt pans</h5><span class="a-meta">Half day · Easy</span></div>
+        <p>900 years of continuous salt production, plus the island's famous lace-making tradition and a much calmer old town than Novalja. The Solana salt pans are still active and make for a striking, almost lunar landscape of white basins against blue sea — go in late afternoon when the light is best and the heat has eased off.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Pag Lace Museum</h5><span class="a-meta">1 hr · Easy</span></div>
+        <p>A small museum in the Ducal Palace on Pag Town's main square, dedicated to the island's UNESCO-listed lacework — a good rained-off-the-beach option. Pag lace-making dates back to the Renaissance and was recognised by UNESCO as Intangible Cultural Heritage in 2009; seeing genuine pieces here is useful before buying any as a souvenir, since imitations are common.</p>
+      </div>
+      <div class="activity-card">
+        <div class="a-top"><h5>Novalja City Museum &amp; Roman aqueduct</h5><span class="a-meta">1–2 hrs · Easy</span></div>
+        <p>A small museum with maritime and archaeological exhibits, doubling as the entrance to a 2,000-year-old underground Roman water tunnel beneath the town. Small but well put together, with old photographs of the island alongside the archaeological finds — easily combined with the aqueduct walk above since they share the same entrance.</p>
+      </div>
+    </div>
+
+    <div class="subsection-label"><h4>Where We'd Eat</h4><div class="rule"></div></div>
+    <div class="resto-grid">
+      <div class="resto-card">
+        <div class="r-top"><h5>Boškinac</h5><span class="r-star">★ Michelin Star</span></div>
+        <div class="r-loc">Hotel Boškinac, outside Novalja</div>
+        <p>Pag lamb, day-boat fish, and the island's own wine list, reinterpreted with real creativity. The standout meal of the entire week.</p>
+        <div class="r-quote">"Of all the Croatian island starred restaurants, this had the best food — creative, flavoursome, beautifully presented."</div>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Konoba Didova Kuća</h5><span class="r-star">Rare Find</span></div>
+        <div class="r-loc">Šimuni village, short drive from Novalja</div>
+        <p>A colourful, vine-draped terrace serving lamb šugo and a tuna pašticada — a genuine local favourite, not a tourist stop.</p>
+        <div class="r-quote">"I didn't think I liked lamb until I tried this — amazed."</div>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Restaurant Bartol</h5><span class="r-star">Local Favourite</span></div>
+        <div class="r-loc">Novalja</div>
+        <p>Unassuming from outside, top-notch on the plate — lamb and octopus carpaccio, fresh tuna, reasonably priced for the quality.</p>
+      </div>
+      <div class="resto-card">
+        <div class="r-top"><h5>Starac i More</h5><span class="r-star">Sunset Table</span></div>
+        <div class="r-loc">Novalja seafront</div>
+        <p>A seafront tasting menu built around the day's catch — order the tuna steak medium-rare and watch the sun go down over the channel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ITINERARIES -->
+  <section class="itin-section" id="itineraries">
+    <span class="chapter-tag tag-sage" style="background:#EFE9DC; color:#7a6a4a;">Three Ways To Walk The Route</span>
+    <h2 style="font-size:clamp(28px,4.6vw,42px);">Pick your week</h2>
+    <p class="sub">Our original two-base route through Istria and the Julian border — still the backbone of the trip. Each version trades certain days for ones you can't do in the others.</p>
+
+    <div class="itin-tabs" role="tablist">
+      <button class="itin-tab active" role="tab" data-tab="trail">The Trail-Heavy Week</button>
+      <button class="itin-tab" role="tab" data-tab="culture">The Old-Towns Week</button>
+      <button class="itin-tab" role="tab" data-tab="coast">The Coast-and-Canyon Week</button>
+    </div>
+
+    <div class="itin-panel active" data-panel="trail">
+      <div class="itin-head">
+        <h3>The Trail-Heavy Week</h3>
+        <span class="pace mono">Most walking · Least driving</span>
+      </div>
+      <div class="exclusive-box">
+        <strong>Only in this version</strong>
+        The full Učka ridge traverse and the Sella Nevea high-mountain trail — both dropped or shortened in the other two routes to make room for towns.
+      </div>
+      <ul class="day-list">
+        <li><span class="d mono">Day 1</span><div class="body"><strong>Arrive, settle into Motovun</strong><span>Short orientation walk on the walls; early night after travel.</span></div></li>
+        <li><span class="d mono">Day 2</span><div class="body"><strong>Učka Nature Park — ridge trail</strong><span>Full out-and-back on the family-friendly ridge section, sea views the whole way.</span></div></li>
+        <li><span class="d mono">Day 3</span><div class="body"><strong>Mirna Valley forest walk + truffle search</strong><span>An easy-underfoot walk built around the actual truffle-hunting route.</span></div></li>
+        <li><span class="d mono">Day 4</span><div class="body"><strong>Risnjak National Park</strong><span>A longer drive but a genuinely wild forested-mountain hike inland — almost no other visitors.</span></div></li>
+        <li><span class="d mono">Day 5</span><div class="body"><strong>Drive to Tarvisio</strong><span>Transfer day; arrive by early afternoon, easy valley walk near the hotel.</span></div></li>
+        <li><span class="d mono">Day 6</span><div class="body"><strong>Sella Nevea high trail</strong><span>The main alpine hiking day — real mountain terrain, marked family routes.</span></div></li>
+        <li><span class="d mono">Day 7</span><div class="body"><strong>Short Tarvisio valley walk, then depart</strong><span>A gentle final walk rather than a full town day.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="itin-panel" data-panel="culture">
+      <div class="itin-head">
+        <h3>The Old-Towns Week</h3>
+        <span class="pace mono">Most history · Gentle walking</span>
+      </div>
+      <div class="exclusive-box">
+        <strong>Only in this version</strong>
+        Full half-days inside Labin's old town, Pazin's castle and canyon, and the Cividale UNESCO Lombard sites.
+      </div>
+      <ul class="day-list">
+        <li><span class="d mono">Day 1</span><div class="body"><strong>Arrive, settle into Motovun</strong><span>Walk the walls at golden hour, dinner in the old town.</span></div></li>
+        <li><span class="d mono">Day 2</span><div class="body"><strong>Labin old town, full day</strong><span>Wander the hill town properly, then down to Rabac for a swim and gelato.</span></div></li>
+        <li><span class="d mono">Day 3</span><div class="body"><strong>Pazin — castle and canyon</strong><span>The dramatic canyon and castle, plus an easy walk along the gorge rim.</span></div></li>
+        <li><span class="d mono">Day 4</span><div class="body"><strong>Easy Učka viewpoint walk + free afternoon</strong><span>A short, flat version of the ridge walk; afternoon free in Motovun.</span></div></li>
+        <li><span class="d mono">Day 5</span><div class="body"><strong>Drive to Cividale del Friuli</strong><span>Transfer day; arrive in time for an evening stroll over the Devil's Bridge.</span></div></li>
+        <li><span class="d mono">Day 6</span><div class="body"><strong>Cividale UNESCO sites, full day</strong><span>The Lombard Temple, the Christian Museum, the old Jewish quarter.</span></div></li>
+        <li><span class="d mono">Day 7</span><div class="body"><strong>Gorizia / Nova Gorica, then depart</strong><span>A morning in the town split by the Italy–Slovenia border.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="itin-panel" data-panel="coast">
+      <div class="itin-head">
+        <h3>The Coast-and-Canyon Week</h3>
+        <span class="pace mono">Most variety · One full rest day</span>
+      </div>
+      <div class="exclusive-box">
+        <strong>Only in this version</strong>
+        A full beach-and-pool day at a proper family resort, plus the Vipava Valley wine-country walk.
+      </div>
+      <ul class="day-list">
+        <li><span class="d mono">Day 1</span><div class="body"><strong>Arrive, settle into Labin</strong><span>Easy first evening, short walk into the old town for dinner.</span></div></li>
+        <li><span class="d mono">Day 2</span><div class="body"><strong>Rabac beach and Rovinj family resort day</strong><span>A full rest day at the pools and kids' club.</span></div></li>
+        <li><span class="d mono">Day 3</span><div class="body"><strong>Cres or Lošinj island day trip</strong><span>Ferry across for coastal walking and a quieter island pace.</span></div></li>
+        <li><span class="d mono">Day 4</span><div class="body"><strong>Motovun + Mirna valley, half day each</strong><span>A condensed version of the hill-town and forest walk.</span></div></li>
+        <li><span class="d mono">Day 5</span><div class="body"><strong>Drive to Cividale via the Vipava Valley</strong><span>Break the transfer with a gentle wine-country walk in Vipava.</span></div></li>
+        <li><span class="d mono">Day 6</span><div class="body"><strong>Cividale old town + short Julian Alps taster</strong><span>Morning in Cividale, afternoon drive up toward Tarvisio.</span></div></li>
+        <li><span class="d mono">Day 7</span><div class="body"><strong>Tarvisio town, then depart</strong><span>A relaxed final morning before the trip home.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MAPS & LOCATIONS -->
+  <section class="maps-section" id="maps">
+    <span class="chapter-tag tag-sage" style="background:#EFE9DC; color:#7a6a4a;">Maps &amp; Locations</span>
+    <h2 style="font-size:clamp(28px,4.6vw,42px);">Every place, ready to open</h2>
+    <p class="sub">Every hotel and landmark from this guide, with verified addresses and a direct link to Google Maps — tap "Open all" to view a destination's full set of pins at once, or jump to any single location.</p>
+
+    <div class="map-region">
+      <div class="map-region-head">
+        <h3>Istria — Motovun &amp; Labin</h3>
+        <a class="open-all" href="https://maps.google.com/?cid=7455028685578949984" target="_blank" rel="noopener">Open area in Maps →</a>
+      </div>
+      <div class="mini-map-wrap">
+        <svg class="mini-map" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relative map of Istria — Motovun &amp; Labin">
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="#F2EDE3"/>
+          <path d="M 280,170 L 280,70 C 240,90 210,110 195,170 Z" fill="#D7E3E8"/>
+      <path d="M 280,170 L 280,70 C 240,90 210,110 195,170 Z" fill="none" stroke="#B9CBD2" stroke-width="1"/>
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="none" stroke="#C9C2AC" stroke-width="1"/>
+          <path d="M 109.2,50.3 L 73.5,32.0 L 206.5,60.2 L 183.6,138.0" stroke="#A6492D" stroke-width="1.3" stroke-dasharray="4,3" fill="none" opacity="0.55"/>
+          <g transform="translate(109.2,50.3)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(73.5,32.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(206.5,60.2)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(183.6,138.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#3D5A6C" stroke="#FBF9F4" stroke-width="1.5"/>
+        <rect x="-2.5" y="-2.5" width="5" height="5" fill="white" transform="rotate(45) scale(0.85)"/>
+      </g>
+          <text x="109.2" y="36.3" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Hotel Kastel</text><text x="73.5" y="50.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">San Canzian</text><text x="206.5" y="46.2" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Učka Nature Park</text><text x="183.6" y="156.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Labin</text>
+          <g transform="translate(20,148)">
+        <line x1="0" y1="0" x2="64" y2="0" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="64" y1="-3" x2="64" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <text x="32" y="-6" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#52504a">20 km</text>
+      </g>
+          <g transform="translate(254,22)">
+        <circle cx="0" cy="0" r="13" fill="#FBF9F4" stroke="#C9C2AC" stroke-width="1"/>
+        <path d="M0,-9 L3,2 L0,-1 L-3,2 Z" fill="#A6492D"/>
+        <text x="0" y="-14" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#7a776e" font-weight="700">N</text>
+      </g>
+        </svg>
+        <div class="map-legend"><span><i style="background:#A6492D"></i>Hotel</span><span><i style="background:#3D5A6C"></i>Town</span><span><i style="background:#6B7A5E"></i>Nature</span><span class="legend-divider">·</span><span>– – Route order</span><span class="legend-divider">·</span><span>Sea / coast shaded</span></div>
+      </div>
+      <div class="location-grid">
+        <a class="location-card" href="https://maps.google.com/?cid=17816400225747159616" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Kastel</div><div class="l-addr">Trg A. Antico 7, Motovun</div></div>
+          <div class="l-meta"><div class="l-rating">4.3 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=5740544014625378518" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">San Canzian Hotel &amp; Residences</div><div class="l-addr">Mužolini Donji 7, Buje</div></div>
+          <div class="l-meta"><div class="l-rating">4.8 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=11659976431847192915" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Labin old town</div><div class="l-addr">Labin, Croatia</div></div>
+          <div class="l-meta"><div class="l-rating">&nbsp;</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=5865152031981603826" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Učka Nature Park</div><div class="l-addr">Poklon 8, Vela Učka</div></div>
+          <div class="l-meta"><div class="l-rating">4.8 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-region">
+      <div class="map-region-head">
+        <h3>Friuli — Cividale &amp; the Julian Alps</h3>
+        <a class="open-all" href="https://maps.google.com/?cid=976194009771797995" target="_blank" rel="noopener">Open area in Maps →</a>
+      </div>
+      <div class="mini-map-wrap">
+        <svg class="mini-map" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relative map of Friuli — Cividale &amp; the Julian Alps">
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="#F2EDE3"/>
+          <path d="M 0,0 L 280,0 L 280,55 C 220,40 180,70 130,50 C 90,35 40,55 0,40 Z" fill="#E3E6DD"/>
+      <path d="M 0,40 C 40,55 90,35 130,50 C 180,70 220,40 280,55" fill="none" stroke="#C7CDBC" stroke-width="1"/>
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="none" stroke="#C9C2AC" stroke-width="1"/>
+          <path d="M 127.5,138.0 L 135.1,62.0 L 152.5,32.0 L 152.3,32.2" stroke="#A6492D" stroke-width="1.3" stroke-dasharray="4,3" fill="none" opacity="0.55"/>
+          <g transform="translate(127.5,138.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(135.1,62.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(152.5,32.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#3D5A6C" stroke="#FBF9F4" stroke-width="1.5"/>
+        <rect x="-2.5" y="-2.5" width="5" height="5" fill="white" transform="rotate(45) scale(0.85)"/>
+      </g><g transform="translate(152.3,32.2)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g>
+          <text x="127.5" y="124.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Domus Iulii</text><text x="135.1" y="80.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Sella Nevea</text><text x="152.5" y="18.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Tarvisio</text><text x="152.3" y="50.2" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Hotel Edelhof</text>
+          <g transform="translate(20,148)">
+        <line x1="0" y1="0" x2="58" y2="0" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="58" y1="-3" x2="58" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <text x="29" y="-6" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#52504a">25 km</text>
+      </g>
+          <g transform="translate(254,22)">
+        <circle cx="0" cy="0" r="13" fill="#FBF9F4" stroke="#C9C2AC" stroke-width="1"/>
+        <path d="M0,-9 L3,2 L0,-1 L-3,2 Z" fill="#A6492D"/>
+        <text x="0" y="-14" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#7a776e" font-weight="700">N</text>
+      </g>
+        </svg>
+        <div class="map-legend"><span><i style="background:#A6492D"></i>Hotel</span><span><i style="background:#3D5A6C"></i>Town</span><span><i style="background:#6B7A5E"></i>Nature</span><span class="legend-divider">·</span><span>– – Route order</span><span class="legend-divider">·</span><span>Sea / coast shaded</span></div>
+      </div>
+      <div class="location-grid">
+        <a class="location-card" href="https://maps.google.com/?cid=14095159916339033808" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Domus Iulii</div><div class="l-addr">Largo Boiani 8, Cividale del Friuli</div></div>
+          <div class="l-meta"><div class="l-rating">4.8 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=14171574274106527316" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Edelhof</div><div class="l-addr">Via Armando Diaz 27, Tarvisio</div></div>
+          <div class="l-meta"><div class="l-rating">4.6 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=4183316744787150838" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Tarvisio</div><div class="l-addr">Province of Udine, Italy</div></div>
+          <div class="l-meta"><div class="l-rating">&nbsp;</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=10537876127969220008" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Sella Nevea</div><div class="l-addr">Province of Udine, Italy</div></div>
+          <div class="l-meta"><div class="l-rating">&nbsp;</div><div class="l-arrow">Open →</div></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-region">
+      <div class="map-region-head">
+        <h3>Opatija — The Habsburg Riviera</h3>
+        <a class="open-all" href="https://maps.google.com/?cid=288420937511715472" target="_blank" rel="noopener">Open area in Maps →</a>
+      </div>
+      <div class="mini-map-wrap">
+        <svg class="mini-map" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relative map of Opatija — The Habsburg Riviera">
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="#F2EDE3"/>
+          <path d="M 280,170 L 280,0 L 260,0 C 250,50 255,110 280,170 Z" fill="#D7E3E8"/>
+      <path d="M 280,0 L 260,0 C 250,50 255,110 280,170" fill="none" stroke="#B9CBD2" stroke-width="1"/>
+      <path d="M 0,170 L 0,90 C 20,70 35,100 55,170 Z" fill="#E3E6DD"/>
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="none" stroke="#C9C2AC" stroke-width="1"/>
+          <path d="M 225.0,70.0 L 241.9,49.3 L 248.0,37.9 L 32.0,132.1" stroke="#A6492D" stroke-width="1.3" stroke-dasharray="4,3" fill="none" opacity="0.55"/>
+          <g transform="translate(225.0,70.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(241.9,49.3)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(248.0,37.9)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(32.0,132.1)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g>
+          <text x="225.0" y="56.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Hotel Admiral</text><text x="241.9" y="67.3" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#3f3d39" font-weight="600">Hotel Kvarner</text><text x="248.0" y="23.9" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#3f3d39" font-weight="600">The Lungomare</text><text x="32.0" y="150.1" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#3f3d39" font-weight="600">Učka (Vojak)</text>
+          <g transform="translate(20,148)">
+        <line x1="0" y1="0" x2="58" y2="0" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="58" y1="-3" x2="58" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <text x="29" y="-6" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#52504a">2 km</text>
+      </g>
+          <g transform="translate(254,22)">
+        <circle cx="0" cy="0" r="13" fill="#FBF9F4" stroke="#C9C2AC" stroke-width="1"/>
+        <path d="M0,-9 L3,2 L0,-1 L-3,2 Z" fill="#A6492D"/>
+        <text x="0" y="-14" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#7a776e" font-weight="700">N</text>
+      </g>
+        </svg>
+        <div class="map-legend"><span><i style="background:#A6492D"></i>Hotel</span><span><i style="background:#3D5A6C"></i>Town</span><span><i style="background:#6B7A5E"></i>Nature</span><span class="legend-divider">·</span><span>– – Route order</span><span class="legend-divider">·</span><span>Sea / coast shaded</span></div>
+      </div>
+      <div class="location-grid">
+        <a class="location-card" href="https://maps.google.com/?cid=5543288520875488261" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Kvarner — Liburnia</div><div class="l-addr">Ul. Pava Tomašića 2, Opatija</div></div>
+          <div class="l-meta"><div class="l-rating">4.5 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=12077760841583537066" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Admiral</div><div class="l-addr">Ul. Maršala Tita 139, Opatija</div></div>
+          <div class="l-meta"><div class="l-rating">4.4 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=2921525208627328446" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">The Lungomare promenade</div><div class="l-addr">Obalno šetalište Franje Josipa I, Opatija</div></div>
+          <div class="l-meta"><div class="l-rating">4.7 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=5865152031981603826" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Učka Nature Park (Vojak)</div><div class="l-addr">Poklon 8, Vela Učka</div></div>
+          <div class="l-meta"><div class="l-rating">4.8 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-region">
+      <div class="map-region-head">
+        <h3>Cres — The Wild Island</h3>
+        <a class="open-all" href="https://maps.google.com/?cid=2531267121846748311" target="_blank" rel="noopener">Open area in Maps →</a>
+      </div>
+      <div class="mini-map-wrap">
+        <svg class="mini-map" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relative map of Cres — The Wild Island">
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="#F2EDE3"/>
+          <path d="M 280,0 L 280,170 L 235,170 L 240,0 Z" fill="#D7E3E8"/>
+      <path d="M 0,0 L 0,170 L 60,170 L 50,0 Z" fill="#D7E3E8"/>
+      <path d="M 80,5 C 110,0 150,10 165,40 C 180,75 145,95 160,130 C 170,150 145,165 110,168 C 85,170 70,150 75,120 C 80,90 55,60 65,30 C 70,15 75,8 80,5 Z" fill="#EFE9DC" stroke="#D9CFB8" stroke-width="1"/>
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="none" stroke="#C9C2AC" stroke-width="1"/>
+          <path d="M 135.6,32.0 L 151.1,104.4 L 128.9,138.0" stroke="#A6492D" stroke-width="1.3" stroke-dasharray="4,3" fill="none" opacity="0.55"/>
+          <g transform="translate(135.6,32.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(151.1,104.4)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(128.9,138.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#3D5A6C" stroke="#FBF9F4" stroke-width="1.5"/>
+        <rect x="-2.5" y="-2.5" width="5" height="5" fill="white" transform="rotate(45) scale(0.85)"/>
+      </g>
+          <text x="135.6" y="18.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Beli Vulture Sanctuary</text><text x="151.1" y="122.4" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Hotel Kimen</text><text x="128.9" y="124.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Lubenice</text>
+          <g transform="translate(20,148)">
+        <line x1="0" y1="0" x2="63" y2="0" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="63" y1="-3" x2="63" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <text x="32" y="-6" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#52504a">15 km</text>
+      </g>
+          <g transform="translate(254,22)">
+        <circle cx="0" cy="0" r="13" fill="#FBF9F4" stroke="#C9C2AC" stroke-width="1"/>
+        <path d="M0,-9 L3,2 L0,-1 L-3,2 Z" fill="#A6492D"/>
+        <text x="0" y="-14" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#7a776e" font-weight="700">N</text>
+      </g>
+        </svg>
+        <div class="map-legend"><span><i style="background:#A6492D"></i>Hotel</span><span><i style="background:#3D5A6C"></i>Town</span><span><i style="background:#6B7A5E"></i>Nature</span><span class="legend-divider">·</span><span>– – Route order</span><span class="legend-divider">·</span><span>Sea / coast shaded</span></div>
+      </div>
+      <div class="location-grid">
+        <a class="location-card" href="https://maps.google.com/?cid=4378816528773229726" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Kimen</div><div class="l-addr">Ulica Mate Solisa 5, Cres</div></div>
+          <div class="l-meta"><div class="l-rating">4.6 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=5273764566126956517" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Beli Vulture Sanctuary</div><div class="l-addr">Beli 4, Cres</div></div>
+          <div class="l-meta"><div class="l-rating">4.6 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=16956547733631896276" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Lubenice</div><div class="l-addr">Lubenice, Croatia</div></div>
+          <div class="l-meta"><div class="l-rating">&nbsp;</div><div class="l-arrow">Open →</div></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-region">
+      <div class="map-region-head">
+        <h3>Novalja &amp; Pag — The Salt Island</h3>
+        <a class="open-all" href="https://maps.google.com/?cid=12510276843590471022" target="_blank" rel="noopener">Open area in Maps →</a>
+      </div>
+      <div class="mini-map-wrap">
+        <svg class="mini-map" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relative map of Novalja &amp; Pag — The Salt Island">
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="#F2EDE3"/>
+          <path d="M 0,0 L 280,0 L 280,40 C 220,20 150,15 80,30 C 40,40 10,30 0,15 Z" fill="#D7E3E8"/>
+      <path d="M 280,170 L 0,170 L 0,140 C 60,150 150,160 230,150 C 260,146 280,150 280,140 Z" fill="#D7E3E8"/>
+      <path d="M 30,25 C 70,15 110,25 130,40 C 150,55 130,65 140,80 C 155,100 190,110 200,130 C 210,145 180,150 150,145 C 110,138 70,130 50,110 C 30,90 20,55 30,25 Z" fill="#EFE9DC" stroke="#D9CFB8" stroke-width="1"/>
+          <rect x="0" y="0" width="280" height="170" rx="4" fill="none" stroke="#C9C2AC" stroke-width="1"/>
+          <path d="M 99.1,32.0 L 106.9,58.0 L 89.0,49.9 L 191.0,138.0" stroke="#A6492D" stroke-width="1.3" stroke-dasharray="4,3" fill="none" opacity="0.55"/>
+          <g transform="translate(99.1,32.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(106.9,58.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#6B7A5E" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M0,-3 L2,1 L-2,1 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(89.0,49.9)">
+        <circle cx="0" cy="0" r="7.5" fill="#A6492D" stroke="#FBF9F4" stroke-width="1.5"/>
+        <path d="M-3,2 L-3,-2 L0,-4 L3,-2 L3,2 Z" fill="white" transform="scale(0.9)"/>
+      </g><g transform="translate(191.0,138.0)">
+        <circle cx="0" cy="0" r="7.5" fill="#3D5A6C" stroke="#FBF9F4" stroke-width="1.5"/>
+        <rect x="-2.5" y="-2.5" width="5" height="5" fill="white" transform="rotate(45) scale(0.85)"/>
+      </g>
+          <text x="99.1" y="18.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Hotel Boškinac</text><text x="106.9" y="76.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Zrće Beach</text><text x="89.0" y="35.9" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Liberty Plaza</text><text x="191.0" y="156.0" font-size="9.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#3f3d39" font-weight="600">Pag Town</text>
+          <g transform="translate(20,148)">
+        <line x1="0" y1="0" x2="75" y2="0" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <line x1="75" y1="-3" x2="75" y2="3" stroke="#52504a" stroke-width="1.5"/>
+        <text x="37" y="-6" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#52504a">10 km</text>
+      </g>
+          <g transform="translate(254,22)">
+        <circle cx="0" cy="0" r="13" fill="#FBF9F4" stroke="#C9C2AC" stroke-width="1"/>
+        <path d="M0,-9 L3,2 L0,-1 L-3,2 Z" fill="#A6492D"/>
+        <text x="0" y="-14" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle" fill="#7a776e" font-weight="700">N</text>
+      </g>
+        </svg>
+        <div class="map-legend"><span><i style="background:#A6492D"></i>Hotel</span><span><i style="background:#3D5A6C"></i>Town</span><span><i style="background:#6B7A5E"></i>Nature</span><span class="legend-divider">·</span><span>– – Route order</span><span class="legend-divider">·</span><span>Sea / coast shaded</span></div>
+      </div>
+      <div class="location-grid">
+        <a class="location-card" href="https://maps.google.com/?cid=10509773783755865404" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Hotel Boškinac</div><div class="l-addr">Škopaljska 220, Novalja</div></div>
+          <div class="l-meta"><div class="l-rating">4.6 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=4307052021523976272" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Liberty Plaza</div><div class="l-addr">Lokunje 7, Novalja</div></div>
+          <div class="l-meta"><div class="l-rating">5.0 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=2514272589170093395" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Zrće Beach</div><div class="l-addr">Pag Island — 10 min from Novalja</div></div>
+          <div class="l-meta"><div class="l-rating">4.4 ★</div><div class="l-arrow">Open →</div></div>
+        </a>
+        <a class="location-card" href="https://maps.google.com/?cid=288420937511716896" target="_blank" rel="noopener">
+          <div class="l-info"><div class="l-name">Pag Town</div><div class="l-addr">Pag, Croatia</div></div>
+          <div class="l-meta"><div class="l-rating">&nbsp;</div><div class="l-arrow">Open →</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <h2>Narrowing it down</h2>
+    <p>Once you've agreed on a subset, the two-base structure (4 nights + 3 nights) works well for any combination. The itinerary tab below shows three different ways to split a week — check the "only in this version" callout in each one to see what you'd be trading off.</p>
+  </section>
+
+  <footer>
+    Hotel and restaurant ratings drawn from Tripadvisor, Booking.com, and the Michelin Guide. Prices, availability, and Michelin status change seasonally — confirm directly before booking, especially for multi-room family stays and starred-restaurant tables.
+  </footer>
+
+</div>
+
+<script>
+  const tabs = document.querySelectorAll('.itin-tab');
+  const panels = document.querySelectorAll('.itin-panel');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.querySelector(`.itin-panel[data-panel="${tab.dataset.tab}"]`).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
